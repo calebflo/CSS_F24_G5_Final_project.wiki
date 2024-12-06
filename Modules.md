@@ -11,17 +11,17 @@
    - Monitor file changes and log endpoint activity.
 2. **Set Up ClamAV**:
    - Install ClamAV and configure regular scans:
-     
+
      sudo apt install clamav
      freshclam
      clamscan -r /home
-     ```
+
 3. **Enable MFA**:
    - Install Google Authenticator and enable MFA for remote logins:
-     ```bash
+
      sudo apt install libpam-google-authenticator
      google-authenticator
-     ```
+
 
 ## Testing
 - Simulate phishing attacks and malware infections, then check detection logs in Wazuh and ClamAV.
