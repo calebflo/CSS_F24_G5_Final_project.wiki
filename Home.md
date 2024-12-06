@@ -1,21 +1,22 @@
-Welcome to the CSS_F24_G5_Final_project wiki!
-Secure Office Setup for Remote Workforces
-Project Overview
-This repository contains all the necessary files, configurations, and documentation for the Secure Office Setup for Remote Workforces project. The project demonstrates the application of multi-layered cybersecurity principles, including endpoint security, cryptography, and network security.
+Securing a Home Office Setup
+Overview
+This project demonstrates how to secure a home office setup using a multi-layered cybersecurity approach. It focuses on protecting endpoints, securing data with cryptography, and safeguarding network communications. The project applies key concepts from the following areas:
+-Endpoint Security
+-Cryptography
+-Network Security
 
+Goals
+1. Protect home office devices from malware, phishing, and unauthorized access.
+2. Ensure the confidentiality and integrity of sensitive data.
+3. Encrypt network traffic to mitigate risks like eavesdropping and data theft.
+
+---
 Repository Structure
-/docs/: Detailed project documentation.
-/config/: Configuration files for tools like OpenVPN, UFW, and Wazuh.
-/scripts/: Scripts used for automation and testing.
-/screenshots/: Visual evidence of implementation.
-/results/: Logs and output data from tests and configurations.
-
-How to Use This Repository
-Navigate to the relevant folder based on the type of file you need.
-Follow the instructions in the documentation to replicate the setup.
-
-
-References
-[Wazuh Documentation](https://documentation.wazuh.com/)
-[OpenSSL Guide](https://www.openssl.org/docs/)
-[Google Authenticator Download]https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en_US&pli=1
+-/docs/: Detailed documentation of the project setup and configurations.
+-/config/: Configuration files for tools (e.g., OpenVPN, UFW).
+- /scripts/: Scripts for automating security setups and testing.
+- /screenshots/: Screenshots of configurations and results.
+- /results/: Logs and output data from tests.
+Team Members
+- Member 1: Caleb Flores
+- Member 2: Hector Gomez
