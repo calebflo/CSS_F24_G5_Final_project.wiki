@@ -22,6 +22,6 @@ To replicate the project, ensure you have the following tools and environments:
 1. Install the required tools:
     ```bash
     sudo apt update
-    sudo apt install clamav openssl openvpn wireshark
+    sudo apt install clamav openssl openvpn 
     ```
 2. Follow the scripts and configuration files in `/scripts/` and `/config/` to set up the environment.
