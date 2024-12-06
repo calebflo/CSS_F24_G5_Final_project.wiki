@@ -21,6 +21,5 @@ This project demonstrates how to secure a home office setup using a multi-layere
 - **/results/**: Logs and output data from tests.
 
 ## Team Members
-- Member 1: Endpoint Security Specialist
-- Member 2: Cryptography Expert
-- Member 3: Network Security Specialist
+- Member 1: **Caleb Flores**
+- Member 2: **Hector Gomez Jr**
