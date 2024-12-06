@@ -11,5 +11,3 @@
 ## Network Security
 - Test firewall rules by attempting unauthorized access.
 
-## Logs and Results
-- Test outputs are available in `/results/`.
