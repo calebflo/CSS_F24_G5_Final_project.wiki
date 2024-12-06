@@ -11,7 +11,7 @@
    - Monitor file changes and log endpoint activity.
 2. **Set Up ClamAV**:
    - Install ClamAV and configure regular scans:
-     ```bash
+     
      sudo apt install clamav
      freshclam
      clamscan -r /home
