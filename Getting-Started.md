@@ -9,7 +9,7 @@ To replicate the project, ensure you have the following tools and environments:
 - **Wireshark**: For network traffic analysis.
 - **Linux/Ubuntu VM**: Recommended for a safe and controlled testing environment.
 
-Cloning the Repository
+## Cloning the Repository
 1. Clone the repository using the following commands:
     ```bash
     git clone https://github.com/your-username/home-office-security.git
